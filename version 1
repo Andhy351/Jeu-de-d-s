@@ -1,0 +1,23 @@
+import random
+
+while True:
+    # Touche Entrée pour lancer le jeu
+    input("Appuyez sur Entrée pour lancer les dés")
+
+    de_joueur1 = random.randint(1, 6)
+    de_joueur2 = random.randint(1, 6)
+    total_joueur = de_joueur1 + de_joueur2
+
+    de_bot1 = random.randint(1, 6)
+    de_bot2 = random.randint(1, 6)
+    total_bot = de_bot1 + de_bot2
+
+    print("Joueur : %s\nBot : %s" %(total_joueur, total_bot))
+    
+
+    if total_joueur < total_bot:
+        print("Défaite !")
+    elif total_joueur > total_bot:
+        print("Victoire !")
+    elif total_joueur == total_bot:
+        print("Egalité")
